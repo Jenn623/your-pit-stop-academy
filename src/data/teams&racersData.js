@@ -1,0 +1,150 @@
+/* este es un array de objetos para el renderizado del carrusel de fotos */
+
+const teamsData = [
+    {
+    id: "cadillac",
+    teamNickname: "The New Challenger",
+    teamName: "Cadillac",
+    teamLogo: "/images/Cadillac/cadillac-icon.avif",
+    color: "#aaaaad",
+    history: "Entran con todo en 2026 de la mano de *Andretti*. Es el regreso de un gigante americano para pelearle a los europeos en su propio juego",
+    teamTMI: "Es la apuesta más grande de General Motors para conquistar el mundo de la velocidad",
+    drivers: [
+        {racerName:"Sergio 'Checo' Perez", nickname:"El Ministro de Defensa", driverPic: "/images/Cadillac/checo.avif", skill:"Cuidar las llantas como nadie y defender su posición como un muro", TMI:"Es el piloto mexicano más exitoso y todo un héroe nacional de su país", stats:{edad: "36 años", nacionalidad: "Mexicano", campeonatos: "0"},},
+        {racerName: "Valtteri Bottas", nickname: "Bottas 2.0", driverPic: "/images/Cadillac/bottas.avif", skill: "Trabajo en equipo y velocidad en curvas rápidas", TMI: "Le encanta el ciclismo y tiene una obsesión divertida con tomarse fotos en lagos de Finlandia", stats: {edad: "36 años", nacionalidad: "Finlandia", campeonatos: "0"},},
+    ],
+    },
+    {
+    id: "ferrari",
+    teamNickname: "The Prancing Horse",
+    teamName: "Ferrari",
+    teamLogo: "/images/Ferrari/ferrari-icon.avif",
+    color: "#e8002d",
+    history: "Fundada en 1929 por Enzo Ferrari. Son los 'OG' de la F1; han estado desde la primera carrera en 1950. Si la F1 fuera una religión, Ferrari sería la catedral",
+    teamTMI: "Es el único equipo que ha participado en todas las temporadas de la historia. ¡Son leyenda pura!",
+    drivers: [
+        {racerName:"Charles Leclerc", nickname:"El elegido", driverPic: "/images/Ferrari/lecrerc.png", skill:"Velocidad pura en clasificación (vuela los sábados)", TMI:"Además de piloto, ¡es pianista y compone su propia música!", stats:{edad: "28 años", nacionalidad: "Mónaco", campeonatos: "0"},},
+        {racerName:"Lewis Hamilton", nickname: "Sir Lewis", driverPic: "/images/Ferrari/hamilton.png", skill: "Consistencia total y gestión de llantas", TMI: "Es un icono de la moda y su perro Roscoe tiene pase VIP eterno al Paddock", stats:{edad: "41 años", nacionalidad: "Reino Unido", campeonatos: "7"},},
+    ],
+    },
+    {
+    id: "the-bulls",
+    teamNickname: "The Bulls",
+    teamName: "Red Bull Racing",
+    teamLogo: "/images/Red Bull/red-bull-icon.avif",
+    color: "#3671c6",
+    history: "Fundada en 2005 por Dietrich Mateschitz. Compraron un equipo viejo y decidieron que una marca de bebidas energéticas podía vencer a los gigantes de los autos. Spoiler: lo lograron",
+    teamTMI: "Tienen el récord del Pit Stop más rápido de la historia (¡1.82 segundos!)",
+    drivers: [
+        {racerName:"Max Verstappen", nickname:"Mad Max", driverPic: "/images/Red Bull/verstappen.png", skill:"Agresividad y control bajo la lluvia", TMI:"¡Vive para las carreras! Cuando no está en un F1 real, está en su simulador en casa compitiendo online", stats:{edad: "28 años", nacionalidad: "Países Bajos", campeonatos: "3"},},
+        {racerName:"Isack Hadjar", nickname: "El pequeño gran prospecto", driverPic: "/images/Red Bull/hadjar.avif", skill: "Valentía en los rebases", TMI: "Es el protegido de Red Bull y dicen que tiene el mismo temperamento fuerte que Max.", stats:{edad: "21 años", nacionalidad: "Francia", campeonatos: "0"},},
+    ],
+    },
+    {
+    id: "mclaren",
+    teamNickname: "The Papaya Team",
+    teamName: "McLaren",
+    teamLogo: "/images/McLaren/mcLaren-icon.avif",
+    color: "#ff8000",
+    history: "Fundada en 1963 por Bruce McLaren. Son famosos por su color naranja brillante y por ser siempre los 'cool' de la parrilla.",
+    teamTMI: "Fueron los primeros en construir un coche totalmente de fibra de carbono (más ligero y resistente)",
+    drivers: [
+        {racerName:"Lando Norris", nickname:"Last Lap Lando", driverPic: "/images/McLaren/norris.png", skill:"Reflejos de gato y carisma", TMI:"Es fanático del golf y de los videojuegos; es el piloto más 'streamer' de todos", stats:{edad: "26 años", nacionalidad: "Reino Unido", campeonatos: "0"},},
+        {racerName:"Oscar Piastri", nickname: "El Robot", driverPic: "/images/McLaren/piastri.png", skill: "Calma total. Nada lo pone nervioso, parece que no tiene pulso", TMI: "Ganó casi todas las categorías menores en su primer intento. ¡Un prodigio!", stats:{edad: "24 años", nacionalidad: "Australia", campeonatos: "7"},},
+    ],
+    },
+    { /* cambiar las imágenes a partir de aqui */
+    id: "aston-martin",
+    teamNickname: "The British Elegance",
+    teamName: "Aston Martin",
+    teamLogo: "/images/Aston Martin/aston-martin-icon.avif",
+    color: "#229971",
+    history: "Fundada originalmente como Jordan en 1991, pero renacida como Aston Martin en 2021 por Lawrence Stroll. Es el equipo de 'James Bond'",
+    teamTMI: "Están construyendo una fábrica que parece sacada de una película de ciencia ficción.",
+    drivers: [
+        {racerName:"Fernando Alonso", nickname:"El Nano", driverPic: "/images/Aston Martin/alonso.png", skill:"Astucia. Sabe lo que los demás van a hacer antes que ellos mismos", TMI:"Es el piloto con más carreras en la historia. ¡Lleva compitiendo desde antes que algunos de sus rivales nacieran!", stats:{edad: "44 años", nacionalidad: "España", campeonatos: "2"},},
+        {racerName:"Lance Stroll", nickname: "El Caballero de Montreal", driverPic: "/images/Aston Martin/stroll.png", skill: "Salidas explosivas (gana muchos lugares al arrancar)", TMI: "Además de correr, es un gran jugador de hockey sobre hielo", stats:{edad: "27 años", nacionalidad: "Canadá", campeonatos: "0"},},
+    ],
+    },
+    {
+    id: "mercedes",
+    teamNickname: "The Silver Arrows",
+    teamName: "Mercedes-AMG",
+    teamLogo: "/images/Mercedes/mercedes-icon.avif",
+    color: "#27f4d2", 
+    history: "Mercedes corría en los años 50, se fue y volvió en 2010. Compraron al equipo campeón (Brawn GP) y construyeron un imperio de ingeniería alemana",
+    teamTMI: "Ganaron 8 campeonatos de constructores seguidos (2014-2021). ¡Nadie en la historia ha sido tan dominante por tanto tiempo!",
+    drivers: [
+        {racerName:"George Rusell", nickname:"El Presidente (porque dirige la asociación de pilotos)", driverPic: "/images/Mercedes/russell.png", skill:"Perfeccionismo puro. Si el coche tiene una falla, él la encuentra", TMI:"Es famoso por sus PowerPoints. Sí, ¡le hizo una presentación de diapositivas a Mercedes para convencerlos de que lo contrataran!", stats:{edad: "27 años", nacionalidad: "Reino Unido", campeonatos: "0"},},
+        {racerName:"Kimi Antonelli", nickname: "El Niño Prodigio", driverPic: "/images/Mercedes/antonelli.png", skill: "Velocidad explosiva. Es el diamante en bruto de Mercedes", TMI: "Saltó categorías enteras de formación porque era 'demasiado rápido' para ellas. Es la gran esperanza italiana", stats:{edad: "19 años", nacionalidad: "Italia", campeonatos: "0"},},
+    ],
+    },
+    {
+    id: "williams-racing",
+    teamNickname: "The Heritage Team",
+    teamName: "Williams Racing",
+    teamLogo: "/images/Williams Racing/williams-racing-icon.avif",
+    color: "#1868db",
+    history: "Fundada en 1977 por Sir Frank Williams. Es uno de los equipos más familiares y queridos. Pasaron de un garage humilde a ser gigantes del deporte",
+    teamTMI: "En los años 90 tenían tanta tecnología (suspensión activa) que decían que sus coches eran 'de otro planeta'",
+    drivers: [
+        {racerName:"Alexander Albon", nickname:"Albono", driverPic: "/images/Williams Racing/albon.png", skill:"'Tyre Whisper' (le susurra a las llanatas). Las hace durar una eternidad", TMI:"Tiene muchísimos gatos y mascotas. ¡Es el 'cat lover' oficial de la parrilla!", stats:{edad: "29 años", nacionalidad: "Tailandia", campeonatos: "0"},},
+        {racerName:"Carlos Sainzs", nickname: "Smooth Operator", driverPic: "/images/Williams Racing/sainzs.png", skill: "Inteligencia táctica. Es como un ingeniero manejando el coche", TMI: "Su papá es una leyenda de los rallies. Carlos es fanático del Real Madrid y el golf.", stats:{edad: "31 años", nacionalidad: "España", campeonatos: "0"},},
+    ],
+    },
+    {
+    id: "audi",
+    teamNickname: "The German New Era",
+    teamName: "Audi",
+    teamLogo: "/images/Audi/audi-icon.avif",
+    color: "#ff2d00",
+    history: "Audi entra oficialmente en 2026 tras absorber a Sauber. Es una de las marcas más ganadoras en otras carreras (como Le Mans) y vienen a demostrar que pueden con la F1",
+    teamTMI: "Su motor es 100% hecho en Alemania bajo una tecnología súper secreta de eficiencia",
+    drivers: [
+        {racerName:"Nico Hülkenberg", nickname:"The Hulk", driverPic: "/images/Audi/hulkenberg.png", skill:"Maestro de las condiciones difíciles. Si llueve o hay caos, él brilla", TMI:"Es el piloto con más 'sangre fría' de la parrilla; nada lo altera", stats:{edad: "38 años", nacionalidad: "Alemania", campeonatos: "0"},},
+        {racerName:"Gabriel Bortoleto", nickname: "Berto", driverPic: "/images/Audi/bortoleto.png", skill: "Constancia bajo presión", TMI: "Es el primer brasileño en la F1 en mucho tiempo. Tiene a Fernando Alonso como mentor", stats:{edad: "21 años", nacionalidad: "Brasil", campeonatos: "0"},},
+    ],
+    },
+    {
+    id: "alpine",
+    teamNickname: "The French Style",
+    teamName: "Alpine",
+    teamLogo: "/images/Alpine/alpine-icon.avif",
+    color: "#00a1e8",
+    history: "Es la cara deportiva de Renault. Tienen su sede entre Francia e Inglaterra y buscan recuperar la gloria de sus años dorados",
+    teamTMI: "Son conocidos por sus diseños artísticos y colores vibrantes que cambian según la carrera",
+    drivers: [
+        {racerName:"Pierre Gasly", nickname:"Full Gas", driverPic: "/images/Alpine/gasly.png", skill:"Resiliencia. Ha pasado por momentos duros y siempre vuelve más fuerte", TMI:"Es súper amigo de las estrellas de fútbol y le encanta la moda parisina", stats:{edad: "30 años", nacionalidad: "Francia", campeonatos: "0"},},
+        {racerName:"Franco Colapinto", nickname: "El León de Pilar", driverPic: "/images/Alpine/colapinto.png", skill: "Agresividad en el cuerpo a cuerpo (no le tiene miedo a nadie)", TMI: "¡La 'Colapintomanía' es real! Desató una locura total en Argentina volviendo a poner al país en el mapa de la F1.", stats:{edad: "22 años", nacionalidad: "Argentina", campeonatos: "0"},},
+    ],
+    },
+    {
+    id: "haas",
+    teamNickname: "The American Spirit",
+    teamName: "Haas F1 Team",
+    teamLogo: "/images/Haas/haas-icon.avif",
+    color: "#dee1e2",
+    history: "Fundada en 2016 por Gene Haas. Son el equipo más pequeño de la parrilla y trabajan de forma muy inteligente usando piezas de Ferrari",
+    teamTMI: "Se hicieron famosos mundialmente gracias a la serie de Netflix Drive to Survive",
+    drivers: [
+        {racerName:"Esteban Ocon", nickname:"Oconcin", driverPic: "/images/Haas/ocon.png", skill:"Defensa extrema. Es muy difícil de rebasar", TMI:"Es súper amigo de las estrellas de fútbol y le encanta la moda parisina", stats:{edad: "30 años", nacionalidad: "Francia", campeonatos: "0"},},
+        {racerName:"Oliver Bearman", nickname: "Ollie", driverPic: "/images/Haas/bearman.png", skill: "Adaptación rápida. Se subió a un Ferrari a los 18 años con solo 1 hora de aviso y sumó puntos", TMI: "Es uno de los pilotos más jóvenes en debutar en la historia de la F1", stats:{edad: "20 años", nacionalidad: "Reino Unido", campeonatos: "0"},},
+    ],
+    },
+    {
+    id: "racing-bulls",
+    teamNickname: "The Talent Factory",
+    teamName: "Racing Bulls",
+    teamLogo: "/images/Racing Bulls/racing-bulls-icon.avif",
+    color: "#6692ff",
+    history: "Es el equipo 'hermano menor' de Red Bull. Su misión es probar a los jóvenes talentos antes de pasarlos al equipo grande",
+    teamTMI: "Tienen base en Italia y son famosos por tener el mejor catering (comida) del Paddock",
+    drivers: [
+        {racerName:"Liam Lawson", nickname:"Kiwi", driverPic: "/images/Racing Bulls/lawson.png", skill:"Aprovechar las oportunidades. Siempre que lo llaman de emergencia, cumple", TMI:"Viene de Nueva Zelanda y tuvo que mudarse solo a Europa desde muy niño para cumplir su sueño", stats:{edad: "24 años", nacionalidad: "Nueva Zelanda", campeonatos: "0"},},
+        {racerName:"Arvid Lindblad", nickname: "El Rayo Sueco-Británico", driverPic: "/images/Racing Bulls/lindblad.avif", skill: "Velocidad pura en curvas rápidas", TMI: "Es la joya más joven de la academia de Red Bull para 2026", stats:{edad: "18 años", nacionalidad: "Reino Unido", campeonatos: "0"},},
+    ],
+    },
+
+]
+
+export default teamsData

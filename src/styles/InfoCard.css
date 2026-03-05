@@ -1,0 +1,32 @@
+/*seccion para el contenedor de las tarjetas*/
+.card-border{
+    background: transparent;
+    border: 2px solid rgba(255, 255, 255, 0.2); /* Borde gris sutil */
+    border-radius: 15px;
+    padding: 20px;
+    text-align: center;
+    cursor: pointer;
+    transition: all 0.4s ease; /* Suavidad en la transición */
+    position: relative;
+    overflow: hidden;
+    height: 100%;
+}
+
+/*seccion de animacion al hacer hover sobre las Cards*/
+.card-border:hover{
+    /* mueve el componente 10px hacia Arriba */
+    transform: translateY(-10px);
+    /* efecto de sombra al hacer hover sobre las Cards */
+    box-shadow: 0px 10px 20px rgba(0, 0, 0, 0.5);
+    border-color: #000000; 
+}
+
+/*seccion para el titulo de las tarjetas*/
+.titleCard{
+    font-family: 'F1Font';
+}
+
+/*seccion para la descripcion de las tarjetas*/
+.descriptionCard{
+    font-family: 'Titillium Web SemiBold';
+}
